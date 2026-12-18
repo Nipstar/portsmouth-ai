@@ -1,0 +1,20 @@
+{
+  "name": "aiservicesportsmouth",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "aiservicesportsmouth.co.uk/*",
+      "zone_name": "aiservicesportsmouth.co.uk"
+    },
+    {
+      "pattern": "www.aiservicesportsmouth.co.uk/*",
+      "zone_name": "aiservicesportsmouth.co.uk"
+    }
+  ]
+}
